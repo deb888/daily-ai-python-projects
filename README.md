@@ -19,7 +19,7 @@ Each day's folder has its own `README.md` explaining what it does and how it wor
 | Day | Topic | What it does |
 |-----|-------|--------------|
 | 1 | [Sentiment Classifier](day-01-sentiment-classifier/) | Tiny positive/negative text classifier (TF-IDF + Logistic Regression) |
-| 2 | Spam Classifier | _coming soon_ |
+| 2 | [Spam Classifier](day-02-spam-classifier/) | Tiny SMS spam detector (TF-IDF + Naive Bayes) |
 | 3 | House Price Regression | _coming soon_ |
 | 4 | K-Means Clustering | _coming soon_ |
 | 5 | Image Classifier (sklearn digits) | _coming soon_ |
