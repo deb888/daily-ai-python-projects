@@ -22,7 +22,7 @@ Each day's folder has its own `README.md` explaining what it does and how it wor
 | 2 | [Spam Classifier](day-02-spam-classifier/) | Tiny SMS spam detector (TF-IDF + Naive Bayes) |
 | 3 | [House Price Regression](day-03-house-price-regression/) | Guess a house price from area, bedrooms, age and distance (Linear Regression) |
 | 4 | [Customer Segmentation](day-04-customer-segmentation/) | Group unlabelled customers into segments by spend and visits (K-Means Clustering) |
-| 5 | Loan Approval | _coming soon_ |
+| 5 | [Loan Approval](day-05-loan-approval/) | Approve or reject a loan applicant with readable yes/no rules (Decision Tree) |
 | 6 | Titanic Survival | _coming soon_ |
 | 7 | Sales Forecast | _coming soon_ |
 | 8 | Fraud Detection | _coming soon_ |
