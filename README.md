@@ -26,7 +26,7 @@ Each day's folder has its own `README.md` explaining what it does and how it wor
 | 6 | [Titanic Survival](day-06-titanic-survival/) | Estimate a passenger's survival chance from class, sex, age, fare and family size (Random Forest) |
 | 7 | [Sales Forecast](day-07-sales-forecast/) | Forecast monthly sales with trend + season, moving average vs regression (Time Series) |
 | 8 | [Fraud Detection](day-08-fraud-detection/) | Flag odd card transactions without labels (Isolation Forest anomaly detection) |
-| 9 | Model Evaluation Lab | _coming soon_ |
+| 9 | [Model Evaluation Lab](day-09-model-evaluation-lab/) | Judge a classifier properly: confusion matrix, precision/recall, F1, ROC-AUC and the threshold trade-off |
 | 10 | Handwritten Digit Classifier | _coming soon_ |
 | 11 | Movie Recommender | _coming soon_ |
 | 12 | TF-IDF Search Engine | _coming soon_ |
