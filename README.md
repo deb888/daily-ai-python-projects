@@ -27,7 +27,7 @@ Each day's folder has its own `README.md` explaining what it does and how it wor
 | 7 | [Sales Forecast](day-07-sales-forecast/) | Forecast monthly sales with trend + season, moving average vs regression (Time Series) |
 | 8 | [Fraud Detection](day-08-fraud-detection/) | Flag odd card transactions without labels (Isolation Forest anomaly detection) |
 | 9 | [Model Evaluation Lab](day-09-model-evaluation-lab/) | Judge a classifier properly: confusion matrix, precision/recall, F1, ROC-AUC and the threshold trade-off |
-| 10 | Handwritten Digit Classifier | _coming soon_ |
+| 10 | [Handwritten Digit Classifier](day-10-handwritten-digit-classifier/) | Read handwritten digits 0–9 from tiny 8x8 pictures (SVM, ~99% accurate) |
 | 11 | Movie Recommender | _coming soon_ |
 | 12 | TF-IDF Search Engine | _coming soon_ |
 | 13 | Text Summarizer | _coming soon_ |
