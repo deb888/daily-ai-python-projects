@@ -29,7 +29,7 @@ Each day's folder has its own `README.md` explaining what it does and how it wor
 | 9 | [Model Evaluation Lab](day-09-model-evaluation-lab/) | Judge a classifier properly: confusion matrix, precision/recall, F1, ROC-AUC and the threshold trade-off |
 | 10 | [Handwritten Digit Classifier](day-10-handwritten-digit-classifier/) | Read handwritten digits 0–9 from tiny 8x8 pictures (SVM, ~99% accurate) |
 | 11 | [Movie Recommender](day-11-movie-recommender/) | Suggest movies you haven't seen, from users with similar taste (user-based collaborative filtering, cosine similarity) |
-| 12 | TF-IDF Search Engine | _coming soon_ |
+| 12 | [TF-IDF Search Engine](day-12-tfidf-search-engine/) | Rank short documents by a query with TF-IDF + cosine similarity |
 | 13 | Text Summarizer | _coming soon_ |
 | 14 | Word Embeddings Explorer | _coming soon_ |
 | 15 | News Category Classifier | _coming soon_ |
