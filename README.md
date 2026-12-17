@@ -31,8 +31,8 @@ Each day's folder has its own `README.md` explaining what it does and how it wor
 | 11 | [Movie Recommender](day-11-movie-recommender/) | Suggest movies you haven't seen, from users with similar taste (user-based collaborative filtering, cosine similarity) |
 | 12 | [TF-IDF Search Engine](day-12-tfidf-search-engine/) | Rank short documents by a query with TF-IDF + cosine similarity |
 | 13 | [Text Summarizer](day-13-text-summarizer/) | Pick the most important sentences of a text (extractive TF-IDF summarization) |
-| 14 | Word Embeddings Explorer | _coming soon_ |
-| 15 | News Category Classifier | _coming soon_ |
+| 14 | [Word Embeddings Explorer](day-14-word-embeddings-explorer/) | Train a tiny Word2Vec from scratch and explore word meanings (most similar, analogies like king - man + woman = queen) |
+| 15 | [News Category Classifier](day-15-news-category-classifier/) | Sort news headlines into sport, technology, business or entertainment (TF-IDF + Naive Bayes, 160 headlines, ~78% accurate) |
 | 16 | Rule-Based Chatbot | _coming soon_ |
 | 17 | Retrieval Chatbot | _coming soon_ |
 | 18 | RAG — Ask Your Documents | _coming soon_ |
